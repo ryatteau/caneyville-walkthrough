@@ -1,0 +1,7 @@
+node_modules/
+demo/layout-reference.png
+*.skp
+*.skb
+.env
+.env.*
+LOCAL-NOTES.md

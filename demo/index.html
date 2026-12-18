@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caneyville Hardware | Store Tour</title>
+  <link rel="stylesheet" href="tour.css">
+  <script defer src="tour.js"></script>
+</head>
+<body>
+  <header>
+    <div class="identity"><span class="rule" aria-hidden="true"></span><div><h1>Caneyville Hardware</h1><p>3D store walkthrough · Concept preview</p></div></div>
+    <nav aria-label="Tour views">
+      <button id="walk" aria-pressed="true">Walk</button>
+      <button id="plan" aria-pressed="false">Floor plan</button>
+      <button id="help" aria-haspopup="dialog">Controls</button>
+    </nav>
+  </header>
+  <main>
+    <section class="viewer" aria-label="3D store">
+      <div id="stage" aria-label="Drag to look around"></div>
+      <p id="load" role="status">Loading the store…</p>
+      <div id="touch" aria-label="Touch movement"><div id="stick"><div id="thumb"></div></div><span>Move</span></div>
+      <div class="view-status"><span id="mode">Entrance</span><span id="controller">Xbox ready</span></div>
+    </section>
+    <aside aria-label="Guided tour">
+      <div class="aside-heading"><h2>Tour stops</h2><button id="guide">Play tour</button></div>
+      <ol id="stops"></ol>
+      <div class="display-options"><label><input id="stock" type="checkbox" checked> Show merchandise</label></div>
+    </aside>
+  </main>
+  <dialog id="instructions" aria-labelledby="controls-title">
+    <form method="dialog"><button class="close" aria-label="Close controls" autofocus>×</button></form>
+    <h2 id="controls-title">Explore the store</h2>
+    <dl>
+      <dt>Keyboard and mouse</dt><dd>WASD or arrow keys to move. Drag the view to look. R returns to the entrance.</dd>
+      <dt>Touch</dt><dd>Use the on-screen stick to move. Drag anywhere else in the view to look.</dd>
+      <dt>Xbox controller</dt><dd>Left stick to move. Right stick to look. A goes to the next stop, B returns to the entrance, and Y toggles the floor plan. Press a controller button with the page focused to connect.</dd>
+    </dl>
+  </dialog>
+</body>
+</html>
